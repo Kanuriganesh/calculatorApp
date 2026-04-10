@@ -1,0 +1,28 @@
+.outputContainer{
+     border-width: 2px;
+     border-style: solid;
+     border-color: #000000;  
+     padding: 40px;  
+     border-radius: 10px ;
+}
+
+ul{
+    list-style-type:none;   
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+}      
+li:hover{
+     cursor: pointer;
+}
+
+li{
+    padding: 20px;
+    border-width: 2px;
+    border-style: solid;
+    border-radius:4px ;  
+    border-color: bisque;  
+    margin: 10px;  
+    max-width: 20%;
+}
